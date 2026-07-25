@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Home Design Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────── -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-icon">🏠</span>
+        <span class="brand-name">HomeAI <span class="brand-accent">Design</span></span>
+      </div>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#styles">Styles</a>
+        <a href="#agent" class="btn-nav">Try Assistant</a>
+      </nav>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#styles">Styles</a>
+      <a href="#agent">Try Assistant</a>
+    </div>
+  </header>
+
+  <!-- ─── HERO ─────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <span class="hero-badge">✦ Powered by IBM watsonx Orchestrate</span>
+      <h1 class="hero-title">
+        Design Your Dream Home<br/>
+        <span class="gradient-text">With AI Precision</span>
+      </h1>
+      <p class="hero-subtitle">
+        Describe your vision — our AI assistant generates personalised room layouts,
+        colour palettes, furniture suggestions and mood boards in seconds.
+      </p>
+      <div class="hero-cta">
+        <a href="#agent" class="btn-primary">Start Designing Free</a>
+        <a href="#how-it-works" class="btn-ghost">See How It Works</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>50K+</strong><span>Rooms Designed</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9★</strong><span>User Rating</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>120+</strong><span>Design Styles</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="room-card card-back">
+        <div class="room-img room-img-2"></div>
+        <p>Scandinavian Living Room</p>
+      </div>
+      <div class="room-card card-front">
+        <div class="room-img room-img-1"></div>
+        <p>Modern Minimalist Bedroom</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FEATURES ─────────────────────────────────────── -->
+  <section class="section" id="features">
+    <div class="section-inner">
+      <div class="section-label">What We Offer</div>
+      <h2 class="section-title">Everything You Need to Redesign Any Space</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Colour Palette AI</h3>
+          <p>Get harmonious colour combinations tailored to your room size, lighting, and personal taste.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛋️</div>
+          <h3>Furniture Suggestions</h3>
+          <p>AI-curated furniture picks that match your style, budget, and floor-plan dimensions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📐</div>
+          <h3>Smart Floor Plans</h3>
+          <p>Describe your room and get optimised layout suggestions that maximise space and flow.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💡</div>
+          <h3>Lighting Guidance</h3>
+          <p>Layer ambient, task and accent lighting with expert recommendations for every room type.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🖼️</div>
+          <h3>Mood Board Creator</h3>
+          <p>Visualise your concept with auto-generated mood boards you can share or save instantly.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>24/7 AI Chat</h3>
+          <p>Ask anything, get real-time design advice from an IBM watsonx-powered intelligent agent.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── HOW IT WORKS ──────────────────────────────────── -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="section-inner">
+      <div class="section-label">Simple Process</div>
+      <h2 class="section-title">From Idea to Interior in 3 Steps</h2>
+      <div class="steps-row">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Describe Your Space</h3>
+          <p>Tell the AI your room type, dimensions, and style preferences in plain language.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>AI Generates Ideas</h3>
+          <p>The watsonx Orchestrate agent analyses your input and crafts personalised design concepts.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Refine & Implement</h3>
+          <p>Chat back and forth to fine-tune every detail, then take your plan to reality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── STYLE GALLERY ────────────────────────────────── -->
+  <section class="section" id="styles">
+    <div class="section-inner">
+      <div class="section-label">Design Styles</div>
+      <h2 class="section-title">Which Style Speaks to You?</h2>
+      <div class="styles-grid">
+        <div class="style-card" style="--accent:#c8a96e;">
+          <div class="style-swatch sw-modern"></div>
+          <span>Modern</span>
+        </div>
+        <div class="style-card" style="--accent:#9bbf9a;">
+          <div class="style-swatch sw-scandi"></div>
+          <span>Scandinavian</span>
+        </div>
+        <div class="style-card" style="--accent:#b87c5e;">
+          <div class="style-swatch sw-boho"></div>
+          <span>Bohemian</span>
+        </div>
+        <div class="style-card" style="--accent:#7a9cb8;">
+          <div class="style-swatch sw-industrial"></div>
+          <span>Industrial</span>
+        </div>
+        <div class="style-card" style="--accent:#c4a9c4;">
+          <div class="style-swatch sw-art"></div>
+          <span>Art Deco</span>
+        </div>
+        <div class="style-card" style="--accent:#a3b89a;">
+          <div class="style-swatch sw-japandi"></div>
+          <span>Japandi</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── AGENT SECTION ─────────────────────────────────── -->
+  <section class="section section-agent" id="agent">
+    <div class="section-inner">
+      <div class="section-label">IBM watsonx Orchestrate</div>
+      <h2 class="section-title">Chat With Your AI Design Assistant</h2>
+      <p class="agent-subtitle">Describe your dream space below — ask about colours, furniture, layouts, or any design challenge.</p>
+      <div class="agent-wrapper">
+        <div id="root"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">🏠</span>
+        <span class="brand-name">HomeAI <span class="brand-accent">Design</span></span>
+      </div>
+      <p class="footer-tagline">Transforming spaces with the power of IBM watsonx AI.</p>
+      <p class="footer-copy">© 2025 HomeAI Design. Built with IBM watsonx Orchestrate.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
